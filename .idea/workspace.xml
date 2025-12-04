@@ -5,24 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="625beb7e-f5a2-41a7-99e5-05a9639b1832" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/app/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/app/globals.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/app/layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/app/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/eslint.config.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/next.config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/postcss.config.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/public/file.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/public/globe.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/public/next.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/public/vercel.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/public/window.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/show-and-tell/tsconfig.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/page.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,7 +36,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Users/jocelynmao/WebstormProjects/show-and-tell/show-and-tell/node_modules/typescript/lib",
+    "ts.external.directory.path": "/Users/jocelynmao/WebstormProjects/show-and-tell/node_modules/typescript/lib",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -70,7 +54,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1764886981124</updated>
-      <workItem from="1764886982158" duration="2220000" />
+      <workItem from="1764886982158" duration="4184000" />
     </task>
     <servers />
   </component>
